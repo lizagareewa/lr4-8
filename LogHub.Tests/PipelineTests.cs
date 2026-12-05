@@ -99,7 +99,7 @@ namespace LogHub.Tests
 
             Assert.Equal("[Info] Started", formatted[0]);
             Assert.Contains("StackTrace: at Program.Main", formatted[1]);
-            Assert.Contains("cpu_usage=78.5", formatted[2]);
+            Assert.Contains($"cpu_usage={78.5}", formatted[2]);
             Assert.Equal(1, stats.SimpleCount);
             Assert.Equal(1, stats.ExceptionCount);
             Assert.Equal(1, stats.MetricCount);
